@@ -2,7 +2,7 @@ Welcome! This guide will guide you through setting up Sunshine on Windows and co
 
 # Downloading
 
-You can download the latest version of Sunshine from GitHub releases: [https://github.com/loki-47-6F-64/sunshine/releases/latest](https://linkify.me/5igtIua). For Windows you have to download `Sunshine-Windows.zip` and extract it somewhere safe, where you won't move it or delete it by accident.
+You can download the latest version of Sunshine from GitHub releases: [https://github.com/loki-47-6F-64/sunshine/releases/latest](https://github.com/loki-47-6F-64/sunshine/releases/latest). For Windows you have to download `Sunshine-Windows.zip` and extract it somewhere safe, where you won't move it or delete it by accident.
 
 # Configuring
 
