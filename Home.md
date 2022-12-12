@@ -1,4 +1,5 @@
-### :warning: This project is no longer maintained. :warning:
+### Project Status
+:warning: This project is no longer maintained. :warning:
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/loki-47-6F-64/sunshine?style=for-the-badge&logo=github)
 
